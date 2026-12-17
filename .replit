@@ -26,6 +26,3 @@ author = "agent"
 [[workflows.workflow.tasks]]
 task = "shell.exec"
 args = "bash run.sh"
-
-[workflows.workflow.metadata]
-outputType = "vnc"

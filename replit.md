@@ -1,19 +1,17 @@
-# Chromium on Replit
+# Chromium browser preview
 
 ## Run
 
-The project uses the existing Nix configuration to provide Chromium and the
-`run.sh` launcher to start it. The configured Replit workflow is **Chromium**
-and runs:
+The Nix configuration provides Chromium and Xpra. Start the project with:
 
 ```sh
 bash run.sh
 ```
 
-Start the workflow from the Run button to open Chromium in the desktop preview.
+Forward port `14500` in your editor and open it in a browser. Xpra serves its
+HTML5 client on that port and displays the Chromium window there. Xpra listens
+on all interfaces so the editor's port-forwarding proxy can reach it. Keep the
+forwarded port private; the Xpra server does not configure authentication.
 
-## Notes
-
-- Chromium is installed through `replit.nix`.
-- The launcher stores its profile under `.config/`.
-- Sound output is not supported by this project due to Replit's VNC implementation.
+Set `PORT` to use a different local port. Set `CHROMIUM_PROFILE_DIR` to change
+where Chromium stores its profile.

@@ -1,0 +1,14 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run Chromium Preview",
+      "type": "shell",
+      "command": "bash",
+      "args": [
+        "run.sh"
+      ],
+      "problemMatcher": []
+    }
+  ]
+}

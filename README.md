@@ -11,8 +11,7 @@ This repository allows you to run the [Chromium](https://www.chromium.org/chromi
 
 2. Wait for the environment to set up. This may take a few minutes as it downloads and installs Chromium.
 
-3. Once the setup is complete, click the "Run Project" button on the left sidebar to start the browser.
-    * You may see that the "Preview" tab is empty. This is normal, as Chromium will open in a separate window. Open the "VNC" tab to view the browser interface.
+3. Run `bash run.sh`. Forward port `14500` in your editor, then open that port in a browser to view Chromium.
 
 > ⓘ **Note:**
-> Replit's VNC implementation is very limited, so there will be no sound output!
+> The project uses Xpra's HTML5 client for the browser preview; it does not use Electron or noVNC.

@@ -1,0 +1,9 @@
+{
+  "remote.autoForwardPorts": true,
+  "remote.portsAttributes": {
+    "14500": {
+      "label": "Xpra HTML5 Preview",
+      "onAutoForward": "openBrowser"
+    }
+  }
+}
